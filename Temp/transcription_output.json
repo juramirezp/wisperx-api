@@ -347,7 +347,8 @@
                     "end": 35.648,
                     "score": 0.52
                 }
-            ]
+            ],
+            "speaker": "SPEAKER_00"
         },
         {
             "start": 39.048,
@@ -360,7 +361,8 @@
                     "end": 39.668,
                     "score": 0.287
                 }
-            ]
+            ],
+            "speaker": "SPEAKER_00"
         },
         {
             "start": 46.131,
@@ -415,7 +417,8 @@
                     "end": 49.212,
                     "score": 0.84
                 }
-            ]
+            ],
+            "speaker": "SPEAKER_01"
         },
         {
             "start": 49.232,
@@ -440,7 +443,8 @@
                     "end": 50.793,
                     "score": 0.658
                 }
-            ]
+            ],
+            "speaker": "SPEAKER_01"
         },
         {
             "start": 50.813,
@@ -477,7 +481,8 @@
                     "end": 52.233,
                     "score": 0.72
                 }
-            ]
+            ],
+            "speaker": "SPEAKER_01"
         },
         {
             "start": 53.114,
@@ -520,7 +525,8 @@
                     "end": 57.175,
                     "score": 0.812
                 }
-            ]
+            ],
+            "speaker": "SPEAKER_00"
         },
         {
             "start": 57.656,
@@ -566,7 +572,8 @@
                     "end": 59.356,
                     "score": 0.556
                 }
-            ]
+            ],
+            "speaker": "SPEAKER_00"
         },
         {
             "start": 59.476,
@@ -621,7 +628,8 @@
                     "end": 61.317,
                     "score": 0.756
                 }
-            ]
+            ],
+            "speaker": "SPEAKER_00"
         },
         {
             "start": 61.337,
@@ -682,7 +690,8 @@
                     "end": 65.659,
                     "score": 0.566
                 }
-            ]
+            ],
+            "speaker": "SPEAKER_00"
         },
         {
             "start": 68.883,
@@ -707,7 +716,8 @@
                     "end": 70.484,
                     "score": 0.692
                 }
-            ]
+            ],
+            "speaker": "SPEAKER_01"
         },
         {
             "start": 72.485,
@@ -720,7 +730,8 @@
                     "end": 74.646,
                     "score": 0.411
                 }
-            ]
+            ],
+            "speaker": "SPEAKER_01"
         },
         {
             "start": 74.686,
@@ -757,7 +768,8 @@
                     "end": 79.548,
                     "score": 0.272
                 }
-            ]
+            ],
+            "speaker": "SPEAKER_01"
         },
         {
             "start": 106.169,
@@ -854,7 +866,8 @@
                     "end": 109.271,
                     "score": 0.486
                 }
-            ]
+            ],
+            "speaker": "SPEAKER_00"
         },
         {
             "start": 109.391,
@@ -939,7 +952,8 @@
                     "end": 113.993,
                     "score": 0.879
                 }
-            ]
+            ],
+            "speaker": "SPEAKER_00"
         },
         {
             "start": 114.873,
@@ -1090,7 +1104,8 @@
                     "end": 126.779,
                     "score": 0.229
                 }
-            ]
+            ],
+            "speaker": "SPEAKER_00"
         },
         {
             "start": 140.503,
@@ -1103,7 +1118,8 @@
                     "end": 140.606,
                     "score": 0.272
                 }
-            ]
+            ],
+            "speaker": "SPEAKER_01"
         }
     ]
 }
