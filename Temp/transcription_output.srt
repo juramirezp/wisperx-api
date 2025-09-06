@@ -1,64 +1,696 @@
 1
-00:00:08,468 --> 00:00:35,648
-Si, después de eso... Eso, así que va bien tu cuanto... O sea, espérate, está el desarrollo, está la optimización del System Prom, indexador de contenidos, la integración del Prom, y qué haría, o sea, yo tiraría dos tareas más, uno que es la testeo y pruebas, o testeo y corrección de errores, y por otro lado,
+00:00:01,254 --> 00:00:13,561
+No, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no.
 
 2
-00:00:39,048 --> 00:00:39,667
-LaunchTarget.
+00:00:31,117 --> 00:00:33,218
+va a haber 30 y aunque está no sea, no debería haber el 40.
 
 3
-00:00:46,131 --> 00:00:49,212
-Este, eso ya se ahí, no sé, acá.
+00:00:33,518 --> 00:00:37,020
+Este porcentaje cambia, dependiendo del plan.
 
 4
-00:00:49,231 --> 00:00:50,792
-Sería acá, ¿no?
+00:00:38,259 --> 00:00:43,661
+Y si yo pincho el beneficio aquí claro, pues obviamente es lo que diría, se ve, y esto es lo nuevo.
 
 5
-00:00:50,813 --> 00:00:52,232
-Como ya pasamos a octubre.
+00:00:44,862 --> 00:00:46,584
+El porcentaje más el día.
 
 6
-00:00:53,113 --> 00:00:57,174
-A ver, indexador, integración del Pro.
+00:00:48,143 --> 00:00:48,884
+Lo mismo es la.
 
 7
-00:00:57,655 --> 00:00:59,356
-Y con el 3, por así decirlo.
+00:00:49,145 --> 00:00:50,125
+Les debería aparecer.
 
 8
-00:00:59,475 --> 00:01:01,317
-No, eso, sí, yo lo tiraría por ahí.
+00:00:50,284 --> 00:00:53,906
+No sé si es usted lo pueden probar para ver cómo se comporta.
 
 9
-00:01:01,337 --> 00:01:05,659
-Y junto con eso, la otra tarea de LaunchTarget.
+00:00:56,073 --> 00:00:58,475
+Ya no tengo plan, pero igual voy a mirar cómo lo veo.
 
 10
-00:01:08,882 --> 00:01:10,483
-Eso podríamos adelantarlo.
+00:00:58,494 --> 00:01:00,536
+Y no tiene plan de día para hacer el veinte.
 
 11
-00:01:12,484 --> 00:01:14,646
-Configuración.
+00:01:00,795 --> 00:01:01,676
+Sí, por eso te buscan.
 
 12
-00:01:14,686 --> 00:01:19,548
-Podríamos ir con la pasina.
+00:01:02,076 --> 00:01:02,576
+El base.
 
 13
-00:01:46,168 --> 00:01:49,271
-Si, me imagino que para la Ultra Clip tenemos que pedirle permiso a alguien ¿no?
+00:01:02,758 --> 00:01:02,938
+Sí.
 
 14
-00:01:49,391 --> 00:01:53,992
-O sea, porque ahora eso está como gobernado por otro equipo ¿o no?
+00:01:03,698 --> 00:01:05,659
+No sé la dañita, parece que tenéis plan.
 
 15
-00:01:54,873 --> 00:02:06,778
-Que el que la otra vez no... Si, hay que revisarlo Si, al final hay una cuota, es que... como no pasar esa cuota
+00:01:06,680 --> 00:01:07,740
+Sí, yo tengo plan de hecho.
 
 16
-00:02:20,502 --> 00:02:20,605
+00:01:07,820 --> 00:01:09,302
+Mande cómo se me ve en la aplicación.
+
+17
+00:01:09,322 --> 00:01:12,263
+Y voy a mandar cómo se me ven en sitios privados.
+
+18
+00:01:12,343 --> 00:01:14,444
+Sí, vean en el chate.
+
+19
+00:01:14,465 --> 00:01:16,667
+Se debe el cuarenta, claro, por cierto.
+
+20
+00:01:17,346 --> 00:01:20,590
+Y se me ve el cuarenta más el extracto, así que súper bien.
+
+21
+00:01:20,849 --> 00:01:21,150
+Va bien.
+
+22
+00:01:23,716 --> 00:01:36,525
+El presidente tiene un poco de un pollo, pero va a tener el portal público para, para tampoco tener que sacar la producción y lo que podemos hacer es probarlo en el apieste local.
+
+23
+00:01:37,546 --> 00:01:43,230
+Sí, Cristina, no sé si, pues sería de ver bajo el beneficio que mostró la co, es lo en el apieste local.
+
+24
+00:01:44,390 --> 00:01:44,670
+O sí.
+
+25
+00:01:45,430 --> 00:01:49,013
+Sí, yo creo que sí, hay que buscar el nombre, ¿Colera?
+
+26
+00:01:49,614 --> 00:01:53,215
+Sí, el apatio, eh, quinientos once, en un restaurante.
+
+27
+00:01:57,126 --> 00:01:58,828
+consulta porque quizá entendí mal.
+
+28
+00:01:58,888 --> 00:02:01,629
+Eso se supone que ya quedó actualizado en el monte, ¿no?
+
+29
+00:02:02,269 --> 00:02:03,850
+Claro, eso no es para la prueba.
+
+30
+00:02:04,370 --> 00:02:07,072
+Sí, eso ya está con el porcentaje editado.
+
+31
+00:02:11,514 --> 00:02:12,756
+No sé si alguien tiene ve.
+
+32
+00:02:14,896 --> 00:02:15,478
+No, no.
+
+33
+00:02:15,518 --> 00:02:23,703
+No, oye, pero cuando hicimos las pruebas con la clavo, ¿a los efectos igual se le ve bien?
+
+34
+00:02:23,782 --> 00:02:25,963
+Sí, sí, si tengo la pantalla.
+
+35
+00:02:27,668 --> 00:02:31,530
+Oye, Juan, dentro de la importancia privada, ¿cómo llegaste a ver ese beneficio?
+
+36
+00:02:32,250 --> 00:02:34,570
+Sí, te vas al menú.
+
+37
+00:02:35,070 --> 00:02:35,812
+¿Este es menú?
+
+38
+00:02:36,551 --> 00:02:37,271
+¿Mis beneficio?
+
+39
+00:02:37,633 --> 00:02:37,853
 Sí.
+
+40
+00:02:38,733 --> 00:02:39,752
+Promoción es para ti.
+
+41
+00:02:40,473 --> 00:02:40,674
+Ya.
+
+42
+00:02:41,753 --> 00:02:45,616
+Pinchas y... Ah, que arroz.
+
+43
+00:02:45,635 --> 00:02:49,698
+Por favor, paseo el bebo, el boscado.
+
+44
+00:02:49,737 --> 00:02:51,138
+Promoción es para ti y está acá.
+
+45
+00:02:51,378 --> 00:02:53,118
+La campaña de planes.
+
+46
+00:02:53,719 --> 00:02:54,800
+Debería parecer.
+
+47
+00:02:55,920 --> 00:02:56,781
+Ya, bueno, ahí lo veo.
+
+48
+00:02:57,639 --> 00:02:59,760
+Y ¿qué en qué página está, Juan?
+
+49
+00:03:00,361 --> 00:03:00,882
+En la tres.
+
+50
+00:03:03,302 --> 00:03:04,663
+En el tercer, ¿verdad?
+
+51
+00:03:05,243 --> 00:03:07,286
+Sí, el primero de la página tres.
+
+52
+00:03:07,306 --> 00:03:08,186
+¿Ya?
+
+53
+00:03:08,225 --> 00:03:09,086
+Sí, yo es ahí.
+
+54
+00:03:09,467 --> 00:03:11,427
+Lo veo repetido y eso no veo bien.
+
+55
+00:03:12,328 --> 00:03:16,390
+Ya, lo veo repetido porque está ahí en la prueba, claro, es el porcentaje perfecto.
+
+56
+00:03:16,491 --> 00:03:16,531
+Sí.
+
+57
+00:03:16,890 --> 00:03:19,372
+Y esto es como se va a ver de cara público.
+
+58
+00:03:19,872 --> 00:03:20,092
+Sí.
+
+59
+00:03:20,133 --> 00:03:21,274
+Porcentaje más guía.
+
+60
+00:03:21,533 --> 00:03:22,193
+¿A mí me voy?
+
+61
+00:03:22,213 --> 00:03:24,335
+Yo ahí pegué un recorto de cómo lo veo, no importa el plor.
+
+62
+00:03:24,354 --> 00:03:26,176
+Sí, perdón.
+
+63
+00:03:27,474 --> 00:03:33,337
+Yo lo veo como lo he estado viendo lo que hablamos en la mañana, que me salió solo veinte por ciento de Juan.
+
+64
+00:03:33,358 --> 00:03:34,057
+Sí, está bien.
+
+65
+00:03:34,078 --> 00:03:44,063
+Sí, yo me juro que por nadalí para la cosa y como les comentaba, la mejora de este paso es que se va a agregar los días, que eso no estaba antes en el extracto.
+
+66
+00:03:44,783 --> 00:03:45,944
+En rigor es el extracto.
+
+67
+00:03:46,604 --> 00:03:49,466
+Como todo lo que ponga la joven, el extracto es lo que se va a ver.
+
+68
+00:03:51,187 --> 00:03:54,109
+Ahí también, en el aparte.
+
+69
+00:03:54,128 --> 00:03:55,909
+¿Dónde le vuelve?
+
+70
+00:03:55,930 --> 00:03:56,069
+No, no.
+
+71
+00:03:58,969 --> 00:04:04,352
+Sí, o sea, lo que al costo, pero al final vendrás el origen.
+
+72
+00:04:04,391 --> 00:04:07,193
+Claro, porque el claro, falta el... Está bien.
+
+73
+00:04:08,652 --> 00:04:11,133
+Y acá, ahí, 40.
+
+74
+00:04:13,655 --> 00:04:14,895
+Super.
+
+75
+00:04:14,935 --> 00:04:17,196
+Y ahí el Oscar tiene.
+
+76
+00:04:17,855 --> 00:04:18,576
+Sí, está bien.
+
+77
+00:04:20,757 --> 00:04:21,797
+Claro, sí, se tienen que ver.
+
+78
+00:04:24,512 --> 00:04:32,937
+Y en la, yo no veo cómo llevamos conversado, ojo, que ahora llevamos para que no se duplicarán datos, quedaba porcentaje, en vez cuánto llevamos a los días.
+
+79
+00:04:33,036 --> 00:04:34,038
+Los días, sí.
+
+80
+00:04:34,057 --> 00:04:34,877
+Los días, sí.
+
+81
+00:04:34,918 --> 00:04:35,519
+Sí, sí.
+
+82
+00:04:35,598 --> 00:04:35,798
+Sí, sí.
+
+83
+00:04:35,858 --> 00:04:38,240
+Tienen que irse en la, como está acá, super.
+
+84
+00:04:38,839 --> 00:04:45,244
+Acá, porcentaje y acá lunes a jueves, ingreso, debería haber 20 por ciento, todo junto.
+
+85
+00:04:45,764 --> 00:04:46,923
+Sí, también lo veo bien eso.
+
+86
+00:04:47,944 --> 00:04:48,485
+Super.
+
+87
+00:04:48,685 --> 00:04:51,666
+Y el plan debería ser el normal, porque nosotros no tenemos
+
+88
+00:04:52,894 --> 00:04:59,199
+Dane, tú miraste igual que a ti se te respetar acá abajo, el cuarenta y todo, ¿de acuerdo al... Sí, hijo.
+
+89
+00:04:59,238 --> 00:05:06,322
+De hecho, lo mandé ahí como para que lo revisara, porque me aparece como en la lista, no verse 40% de cuarenta y todo el tiempo.
+
+90
+00:05:06,403 --> 00:05:08,463
+Si yo no se estaríamos súper.
+
+91
+00:05:08,584 --> 00:05:10,745
+Voy a volver a revisar en la descripción, sí.
+
+92
+00:05:10,785 --> 00:05:11,665
+¿Cómo va a ser un cheque?
+
+93
+00:05:12,125 --> 00:05:12,245
+Ya.
+
+94
+00:05:12,766 --> 00:05:18,468
+Y otro beneficio que podemos ver que no es de plan es geste, que están en entretención.
+
+95
+00:05:18,908 --> 00:05:19,810
+Aproso la deje en el chat.
+
+96
+00:05:23,963 --> 00:05:34,846
+Y ese llegamos, sí, nos va a mi igual a mis beneficios, deberían ser beneficios de hoy, porque es el día de hoy.
+
+97
+00:05:35,086 --> 00:05:42,827
+Ahí como para no alertar, porque dije que iba a revisar el tema de la descripción y la aplicación, y también se me va a superviendo.
+
+98
+00:05:43,329 --> 00:05:47,589
+Se ve que el párrafo tiene que verse a un claro, a unos en más.
+
+99
+00:05:48,449 --> 00:05:49,110
+Así que súper.
+
+100
+00:05:49,470 --> 00:05:51,911
+Lo voy a mandar igual por acá para que todos lo tengamos como
+
+101
+00:05:54,458 --> 00:06:01,000
+Y este también lo édite el clínica Gires.
+
+102
+00:06:15,853 --> 00:06:29,838
+Por ejemplo, ahí tenemos un caso de que aunque yo sea por planes y recién yo vi un cuarenta y ustedes estaban vendiendo un veinte, ahora ambos están vendiendo un veinticinco, lo voy a mandar en el chat como para allí, tengo un caso de los beneficios que son transversales para todo independientemente del plan.
+
+103
+00:06:41,605 --> 00:06:48,028
+Pero claro, es como prestaciones, prestaciones presenciales suena como... Claro, porque esto es lo que... O saló, salió.
+
+104
+00:06:48,129 --> 00:06:49,048
+Sí, pero está bien.
+
+105
+00:06:49,389 --> 00:06:49,569
+Ya.
+
+106
+00:06:52,430 --> 00:06:53,771
+Es cierto, es cierto.
+
+107
+00:06:54,492 --> 00:06:56,653
+Sí, es mucho preprés.
+
+108
+00:06:56,713 --> 00:06:57,314
+Es cierto.
+
+109
+00:06:57,853 --> 00:07:00,355
+Oye, es porque me quería ir a mandar ese link para no buscarlo e gustar.
+
+110
+00:07:01,295 --> 00:07:01,956
+¿Qué me mandó esto?
+
+111
+00:07:02,016 --> 00:07:05,959
+El link de... Sí, el que tenía arriba.
+
+112
+00:07:07,920 --> 00:07:07,959
+Es...
+
+113
+00:07:09,826 --> 00:07:12,908
+No, pero estén los beneficios de hoy, me fijé en eso para no estar buscando.
+
+114
+00:07:13,449 --> 00:07:13,850
+Ah, bueno.
+
+115
+00:07:13,910 --> 00:07:15,471
+Bueno, por ser caso.
+
+116
+00:07:15,831 --> 00:07:17,052
+Están los de idea bien, ¿me?
+
+117
+00:07:17,872 --> 00:07:18,833
+¿Qué es el ojo?
+
+118
+00:07:19,512 --> 00:07:22,074
+Están en mis beneficios y beneficios de hoy.
+
+119
+00:07:22,194 --> 00:07:22,694
+Ahí aparezca.
+
+120
+00:07:23,875 --> 00:07:26,396
+Ahora está.
+
+121
+00:07:26,456 --> 00:07:27,458
+Ahora debemos supercar.
+
+122
+00:07:27,958 --> 00:07:28,038
+Ya.
+
+123
+00:07:28,077 --> 00:07:34,422
+Está, estamos bien.
+
+124
+00:07:34,442 --> 00:07:34,622
+Y igual.
+
+125
+00:07:34,641 --> 00:07:34,942
+¿Enermi?
+
+126
+00:07:34,963 --> 00:07:35,142
+¿Entonces?
+
+127
+00:07:35,163 --> 00:07:35,362
+¿Entonces?
+
+128
+00:07:35,382 --> 00:07:35,603
+¿Entonces?
+
+129
+00:07:35,663 --> 00:07:35,942
+¿Entonces?
+
+130
+00:07:36,262 --> 00:07:36,803
+¿Entonces?
+
+131
+00:07:41,410 --> 00:07:45,735
+Si no se sabe, a todos les dije, así que tranquila.
+
+132
+00:07:46,516 --> 00:08:01,653
+En la mañana la joven, así como en un atalye, no era un atalye de misterias, lo estoy dando dramatismo, para que se vino de tener una vela, pero me llevas, así como dañez, que esto no se me vienes, que porque se le ve todas las clientes, así como en el ojo, en realidad, siempre tú así.
+
+133
+00:08:03,937 --> 00:08:05,178
+Pero está súper hecho.
+
+134
+00:08:05,838 --> 00:08:06,499
+Gracias.
+
+135
+00:08:06,798 --> 00:08:07,060
+Gracias.
+
+136
+00:08:07,100 --> 00:08:11,322
+Porque en realidad es tu preocupación a nosotros, no te descanso.
+
+137
+00:08:14,983 --> 00:08:19,365
+Anteas, y todo lo que más propósito de estar mostrando en el documento, acá.
+
+138
+00:08:19,384 --> 00:08:22,387
+Sí, acá tengo las pruebas de los que no tienen plan.
+
+139
+00:08:22,406 --> 00:08:26,189
+Y la de usted, igual las voy a caracá como respaldo de la red de hoy.
+
+140
+00:08:27,048 --> 00:08:28,269
+Super, yo ver, joven.
+
+141
+00:08:28,550 --> 00:08:29,971
+De hecho, se suele ver en el proceso.
+
+142
+00:08:31,512 --> 00:08:42,635
+Si lo pudieras mandarte mal por correo, yo sé que se haya mandado, pero así la pueda volver a mandar por correo estaría genial como el lito que nos da con la ligación a poder hacer el traspaso justamente.
+
+143
+00:08:42,655 --> 00:08:49,058
+Y en el fondo, igual para comentarles que parto el lúneo, entonces, entonces, para que el lúneo partimos editando y todo.
+
+144
+00:08:49,119 --> 00:08:49,899
+¿Qué?
+
+145
+00:08:49,918 --> 00:08:52,100
+¿Cuál?
+
+146
+00:08:52,120 --> 00:08:52,179
+¿Qué?
+
+147
+00:08:52,200 --> 00:08:52,639
+¿Qué?
+
+148
+00:08:52,659 --> 00:08:52,899
+¿Qué?
+
+149
+00:08:52,919 --> 00:08:53,840
+¿Qué?
+
+150
+00:08:53,860 --> 00:08:54,140
+¿Qué?
+
+151
+00:08:54,160 --> 00:08:54,260
+¿Qué?
+
+152
+00:08:54,280 --> 00:08:54,421
+¿Qué?
+
+153
+00:08:54,461 --> 00:08:54,520
+¿Qué?
+
+154
+00:08:54,541 --> 00:08:54,600
+¿Qué?
+
+155
+00:08:54,620 --> 00:08:54,780
+¿Qué?
+
+156
+00:08:54,801 --> 00:08:54,860
+¿Qué?
+
+157
+00:08:54,900 --> 00:08:54,961
+¿Qué?
+
+158
+00:08:56,149 --> 00:09:15,466
+Sí, nosotros entre lunes y miércoles según lo que hablamos con la joyita nuevamente se van a estar haciendo los cambios, entonces nosotros sabíamos pensaban que los jueves deberían hacer esta actividad como todos sincronizados y dejar esto andando de cara al cliente para al menos tener el viernes por si salta cualquier cosíta o tiene que corrigir.
+
+159
+00:09:17,087 --> 00:09:21,072
+Así que eso sería como la programación que nosotros tenemos para la próxima semana.
+
+160
+00:09:24,412 --> 00:09:40,381
+No solo igual con Chris, vamos a estar revisando, porque digo que había jodido parito, porque comentamos como otra que funciona, igual hay que revisarlo en el todo o menos otro lado, pues también vamos a estar durante la otra semana, en la vez que quedan dando todo bien.
+
+161
+00:09:41,942 --> 00:09:47,166
+Sí que bien, me parece que es la piste de ahí, puede dejar este diario a mí, se intenta ir aquí a algo.
+
+162
+00:09:48,606 --> 00:09:48,966
+Exacto.
+
+163
+00:09:49,288 --> 00:09:50,368
+No, súper, súper, súper.
+
+164
+00:09:50,849 --> 00:09:53,110
+Y aquí que entonces les parece que en base a eso,
+
+165
+00:09:56,932 --> 00:09:57,153
+de la gente.
+
+166
+00:10:04,732 --> 00:10:05,732
+Super, super.
+
+167
+00:10:05,773 --> 00:10:16,738
+Entonces, esperamos tu correo, esperamos tu check del lunes, así como solo como aito, como chiquillo, ya empecé a hacer los cambios, y nosotros empecitamos la para el jueves para hacer los cambios productivos.
+
+168
+00:10:16,758 --> 00:10:23,301
+Y por el lado de nosotros, José, Aúz, Bladi, Gabo, entiendo que tenemos que habilitar el flag, ¿cierto?
+
+169
+00:10:23,841 --> 00:10:29,884
+Porque el día está para solo algunos routes, nosotros tendríamos que habilitarlos para todo, para todo en realidad los club.
+
+170
+00:10:30,384 --> 00:10:32,245
+Tanto en la app como en web, ¿cierto, chico?
+
+171
+00:10:35,864 --> 00:10:40,346
+Sí, sí, sí, sí, sí, sí, sí, sí, sí.
+
+172
+00:11:16,557 --> 00:11:20,239
+Entonces, la plexa está todo y el resto está todo.
+
+173
+00:11:55,871 --> 00:12:25,317
+de tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu tu
+
+174
+00:12:38,092 --> 00:12:39,134
+un poco más grande.
 
